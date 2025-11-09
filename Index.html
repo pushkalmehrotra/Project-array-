@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Variables, Objects, and Arrays</title>
+</head>
+<body>
+    <h2>Creating Variables with Objects and Arrays</h2>
+    <h3>Object Example</h3>
+    <p id="objectDisplay">Object properties: </p>
+    
+    <h3>Array Example</h3>
+    <p id="arrayDisplay">Array elements by index: </p>
+    <p id="joinDisplay">Joined array: </p>
+    <p id="popDisplay">Popped element: </p>
+    <p id="remainingArray">Remaining array after pop: </p>
+    
+    <script>
+        var person = { name: "Alice", age: 30, city: "New York" };
+        document.getElementById("objectDisplay").innerHTML += "Name: " + person.name + ", Age: " + person.age + ", City: " + person.city;
+        
+        var fruits = ["Apple", "Banana", "Cherry", "Date"];
+        document.getElementById("arrayDisplay").innerHTML += "Index 0: " + fruits[0] + ", Index 1: " + fruits[1] + ", Index 2: " + fruits[2] + ", Index 3: " + fruits[3];
+        
+        var joinedFruits = fruits.join(" - ");
+        document.getElementById("joinDisplay").innerHTML += joinedFruits;
+        
+        var poppedFruit = fruits.pop();
+        document.getElementById("popDisplay").innerHTML += poppedFruit;
+        
+        document.getElementById("remainingArray").innerHTML += fruits.join(", ");
+    </script>
+</body>
+</html>
